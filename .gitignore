@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local secrets
+.env
+kaggle.json
+
+# Downloaded datasets and caches
+data/
+
+# Generated prediction images/checkpoints
+outputs/
+checkpoints/
+model/
+reports/
